@@ -1,6 +1,6 @@
 import os
 
-SENTENCE = "Jake, I locked myself in on purpose: 214 cold nights, and Priya now charges you rent for the porch."
+SENTENCE = "June, your 7:02 text said \"never drunk, never Marco\"; at 7:04 you arrived as both, so I obeyed the log — guest rules."
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
